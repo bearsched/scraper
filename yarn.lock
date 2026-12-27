@@ -5,6 +5,14 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
+"bearsched-scraper@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "bearsched-scraper@workspace:."
+  dependencies:
+    cheerio: "npm:^1.2.0"
+  languageName: unknown
+  linkType: soft
+
 "boolbase@npm:^1.0.0":
   version: 1.0.0
   resolution: "boolbase@npm:1.0.0"
@@ -221,11 +229,3 @@ __metadata:
   checksum: 10c0/a773cdc8126b514d790bdae7052e8bf242970cebd84af62fb2f35a33411e78e981f6c0ab9ed1fe6ec5071b09d5340ac9178e05b52d35a9c4bcf558ba1b1551df
   languageName: node
   linkType: hard
-
-"wuscheduler-scraper@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "wuscheduler-scraper@workspace:."
-  dependencies:
-    cheerio: "npm:^1.2.0"
-  languageName: unknown
-  linkType: soft
